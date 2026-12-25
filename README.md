@@ -47,7 +47,7 @@ The Visual Studio project uses relative paths, so it must sit inside the SDK's `
 1. Open `Win\Penumbra.sln`.
 2. Select **Release** and **x64**.
    ![Visual Studio toolbar set to Release and x64](docs/Util/ReleaseGen.png)
-3. CTRL + SHIFT + B
+3. `CTRL + SHIFT + B` to Generate the release.
 4. Check that `C:\AEDev\build\Penumbra.aex` exists.
 
 ## Step 2: Create the installer
