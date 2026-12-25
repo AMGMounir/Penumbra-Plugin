@@ -15,6 +15,10 @@ An After Effects relighting plug-in for Windows. It generates depth and normal m
 - Scene shadows + four extra shadow slots (your own layer and some presets I made)
 - GPU acceleration with CPU fallback
 
+## Model
+
+Penumbra uses an ONNX depth estimation model, [Depth-Anything-V2]([MODEL_REPO_URL](https://github.com/DepthAnything/Depth-Anything-V2)), by [Lihe Yang et al.]. The normal maps are calculated from its depth output. The model is their work and is covered by its own license ([Apache 2.0]), not by Penumbra's.
+
 ## Requirements
 
 64-bit Windows and After Effects.
@@ -96,3 +100,12 @@ Run `Output\PenumbraSetup.exe` as administrator. It installs:
 6. Adjust the **Light**, **Surface** and **Shadows** settings.
 
 Maps are saved in a `_relight_maps` folder next to your footage, or next to the project for rendered layers. Precomps, time-remapped layers and unsupported formats are rendered first (into `_relight_renders`), so your default Output Module must produce AVI, MOV or MP4.
+
+
+## License
+
+Penumbra is released under the [MIT License](LICENSE). You can use, modify and redistribute it, provided you keep the copyright and license notice.
+
+Created by [YOUR NAME]. If you share or build on this project, please credit me and link to this repository.
+
+The Adobe After Effects SDK is not covered by this license and remains subject to Adobe's terms.
