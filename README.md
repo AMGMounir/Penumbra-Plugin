@@ -17,7 +17,7 @@ An After Effects relighting plug-in for Windows. It generates depth and normal m
 
 ## Model
 
-Penumbra uses an ONNX depth estimation model, [Depth-Anything-V2]([MODEL_REPO_URL](https://github.com/DepthAnything/Depth-Anything-V2)), by [Lihe Yang et al.]. The normal maps are calculated from its depth output. The model is their work and is covered by its own license ([Apache 2.0]), not by Penumbra's.
+Penumbra uses an ONNX depth estimation model, [Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2), by **Lihe Yang**. The normal maps are calculated from its depth output. The model is their work and is covered by its own license Apache 2.0, not by Penumbra's.
 
 ## Requirements
 
