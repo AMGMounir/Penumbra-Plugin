@@ -4,7 +4,7 @@ An After Effects relighting plug-in for Windows. It generates depth and normal m
 
 |                      Before                      |                     After                      |
 | :----------------------------------------------: | :--------------------------------------------: |
-| ![Scene 1, original](docs/images/base_test1.png) | ![Scene 1, relit](docs/images/image_test1.png) |
+| ![Scene 1, original](docs/images/image1_before.png) | ![Scene 1, relit](docs/images/image1_after.png) |
 | ![Scene 2, original](docs/images/base_test2.jpg) | ![Scene 2, relit](docs/images/image_test2.jpg) |
 
 ## Features
