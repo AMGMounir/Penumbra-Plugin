@@ -25,11 +25,11 @@ Penumbra uses an ONNX depth estimation model, [Depth-Anything-V2](https://github
 
 To build it:
 
-- Visual Studio 2022 with **Desktop development with C++**
-- Adobe After Effects SDK 26.5 [(download from Adobe; not included here)](https://developer.adobe.com/console/servicesandapis/ae)
+- Download Visual Studio 2022 with **Desktop development with C++** [Download](https://aka.ms/vs/17/release/vs_community.exe)
+- Download Adobe After Effects SDK 26.5 [(download from Adobe)](https://developer.adobe.com/console/servicesandapis/ae)
 - Python 3.12, with the `py` launcher
 - [Inno Setup 6](https://jrsoftware.org/isinfo.php)
-- `model.onnx`, from this repository's **Releases** page
+- Download `model.onnx` from [Huggingface](https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx)
 
 ## Folder layout
 
