@@ -106,6 +106,6 @@ Maps are saved in a `_relight_maps` folder next to your footage, or next to the 
 
 Penumbra is released under the [MIT License](LICENSE). You can use, modify and redistribute it, provided you keep the copyright and license notice.
 
-Created by [YOUR NAME]. If you share or build on this project, please credit me and link to this repository.
+Created by **Mounir A**. If you share or build on this project, please credit and link to this repository.
 
 The Adobe After Effects SDK is not covered by this license and remains subject to Adobe's terms.
