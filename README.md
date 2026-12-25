@@ -2,10 +2,10 @@
 
 An After Effects relighting plug-in for Windows. It generates depth and normal maps from your footage, then lights it with a point, spot or parallel light.
 
-|                       Before                        |                      After                      |
-| :-------------------------------------------------: | :---------------------------------------------: |
-| ![Scene 1, original](docs/images/scene1-before.png) | ![Scene 1, relit](docs/images/scene1-after.png) |
-| ![Scene 2, original](docs/images/scene2-before.png) | ![Scene 2, relit](docs/images/scene2-after.png) |
+|                      Before                      |                     After                      |
+| :----------------------------------------------: | :--------------------------------------------: |
+| ![Scene 1, original](docs/images/base_test1.png) | ![Scene 1, relit](docs/images/image_test1.png) |
+| ![Scene 2, original](docs/images/base_test2.jpg) | ![Scene 2, relit](docs/images/image_test2.jpg) |
 
 ## Features
 
