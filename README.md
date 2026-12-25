@@ -2,6 +2,11 @@
 
 An After Effects relighting plug-in for Windows. It generates depth and normal maps from your footage, then lights it with a point, spot or parallel light.
 
+|                       Before                        |                      After                      |
+| :-------------------------------------------------: | :---------------------------------------------: |
+| ![Scene 1, original](docs/images/scene1-before.png) | ![Scene 1, relit](docs/images/scene1-after.png) |
+| ![Scene 2, original](docs/images/scene2-before.png) | ![Scene 2, relit](docs/images/scene2-after.png) |
+
 ## Features
 
 - Depth and Normal maps from an ONNX model Depth-Anything-V2.
@@ -54,7 +59,7 @@ The Visual Studio project uses relative paths, so it must sit inside the SDK's `
 
 1. Open `Win\Penumbra.sln`.
 2. Select **Release** and **x64**.
-   ![alt text](image.png)
+   ![Visual Studio toolbar set to Release and x64](docs/images/ReleaseGen.png)
 3. CTRL + SHIFT + B
 4. Check that `C:\AEDev\build\Penumbra.aex` exists.
 
