@@ -35,29 +35,12 @@ To build it:
 
 The Visual Studio project uses relative paths, so it must sit inside the SDK's `Examples` folder:
 
-1. Unzip the SDK to a short path : C:\AEDev\SDK
+1. Unzip the SDK to a short path : `C:\AEDev\SDK`
 2. Copy the `Penumbra` folder into the SDK's `Examples\Template` folder.
 3. Create the folder `C:\AEDev\build`. The installer expects `Penumbra.aex` there.
 4. In Windows, search for "environment variables" and add a user variable named `AE_PLUGIN_BUILD_DIR` with the value `C:\AEDev\build`.
 5. Close and reopen Visual Studio so it picks up the variable.
 
-```
-<AE SDK>\Examples\
-└── Template\
-    └── Penumbra\
-        ├── Penumbra.cpp
-        ├── penumbra_core.h
-        ├── PenumbraScript.h
-        ├── PenumbraPiPL.r
-        ├── Win\
-        │   ├── Penumbra.sln
-        │   └── Penumbra.vcxproj
-        └── release\
-            ├── build.ps1
-            ├── installer.iss
-            ├── depth_worker.py
-            └── model.onnx          (downloaded from Releases)
-```
 
 ## Step 1: Build the plug-in
 
